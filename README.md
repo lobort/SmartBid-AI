@@ -1,1 +1,1 @@
-# SmartBid-AI-
+# SmartBid-AI
